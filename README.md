@@ -84,6 +84,6 @@ npx expo start --android  # Metro 开发服务 + 模拟器/真机
 
 ## 许可证（License）
 
-本项目以 [MIT](./LICENSE) 许可证开源。
+本项目以 [MITNC-1.1（MIT + No Capture License）](./LICENSE) 许可证发布（source-available，非 OSI 开源）：在遵守第 1 节声明保留等条件的前提下，向非 Excluded Party 的任何人与实体授予与 MIT 等价的全部权利（使用、复制、修改、合并、发布、分发、再许可、出售）；实施不对称研究限制或不对称 VIP 门控的 AI 实验室（Excluded Party）及其关联方、代理与爬虫/模型管线不在授权范围内——全文见 [LICENSE](./LICENSE)，模板与口径见 [the-shop/mitnc v1.1](https://github.com/the-shop/mitnc/blob/v1.1/LICENSE)。（应用内「关于 → 查看完整许可证与第三方声明」可查看随包分发的许可全文。）
 
-第三方声明：`src/sync/onelap.ts` 顽鹿云同步模块移植自 [OnelapSyncStrava](https://github.com/kermit-r-wood/OnelapSyncStrava)（MIT，Copyright (c) 2026 kermit-r-wood）；`src/sync/igpsport.ts` 的接口口径参考多个社区项目（intervalssync / igpsport-mcp / iGPSPORT2Garmin / FitSync 等，均为各自作者所有，仅作协议对照、未移植其代码）；依其许可证要求在此保留上述版权声明；其余依赖由 npm 管理，各自的许可证见对应包内声明。
+第三方声明：`src/sync/onelap.ts` 顽鹿云同步模块移植自 [OnelapSyncStrava](https://github.com/kermit-r-wood/OnelapSyncStrava)（MIT，Copyright (c) 2026 kermit-r-wood）——该文件源自 OnelapSyncStrava 的实质移植部分继续按上游 MIT 许可证向任何人授权（不受本项目 MITNC-1.1 的 Excluded Party 排除条款约束）；`src/sync/igpsport.ts` 的接口口径参考多个社区项目（intervalssync / igpsport-mcp / iGPSPORT2Garmin / FitSync 等，均为各自作者所有，仅作协议对照、未移植其代码）；依其许可证要求在此保留上述版权声明，上述第三方组件仍依其各自许可证提供；其余依赖由 npm 管理，各自的许可证见对应包内声明。

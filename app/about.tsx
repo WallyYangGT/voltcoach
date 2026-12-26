@@ -1,7 +1,7 @@
 /**
  * about.tsx — 关于页（开源维护期新增，自「我的」入口进入）：品牌头（图标/名称/
  * 版本/slogan）、项目简介、仓库与联系入口（GitHub / Issues / 邮箱）、许可与声明
- * （MIT、云同步的平台口径说明：顽鹿/迹驰为社区逆向的非官方接口、Wahoo 为官方 API）。
+ * （MITNC-1.1、云同步的平台口径说明：顽鹿/迹驰为社区逆向的非官方接口、Wahoo 为官方 API）。
  * 素材口径与 README 一致；链接经 Linking 打开。
  */
 import Constants from 'expo-constants';
@@ -84,6 +84,16 @@ export default function AboutScreen() {
           <Text style={styles.body}>{t('about.license')}</Text>
           <Text style={styles.note}>{t('about.thirdParty')}</Text>
           <Text style={styles.note}>{t('about.onelapNote')}</Text>
+          {/* 完整许可证全文与第三方声明（APK 随包合规展示，见 app/license.tsx） */}
+          <Divider style={styles.divider} />
+          <List.Item
+            title={t('about.viewLicense')}
+            left={(props) => <Icon {...props} size={20} source="file-document-outline" color={palette.volt} />}
+            right={(props) => <Icon {...props} size={18} source="chevron-right" color={palette.faint} />}
+            onPress={() => router.push('/license')}
+            titleStyle={{ color: palette.volt }}
+            style={styles.licenseLink}
+          />
         </View>
       </ScrollView>
     </View>
@@ -111,6 +121,7 @@ const styles = StyleSheet.create({
   body: { color: palette.text, fontSize: 13, lineHeight: 20 },
   note: { color: palette.muted, fontSize: 12, lineHeight: 18 },
   divider: { backgroundColor: palette.lineSoft },
+  licenseLink: { paddingHorizontal: 0 },
 });
 
 // 路由级错误边界（架构评审 T2）：本屏渲染异常在此兜底，不再冒泡到根边界丢失导航位置

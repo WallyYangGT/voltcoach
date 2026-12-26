@@ -168,6 +168,11 @@ function RootStack() {
         name="about"
         options={{ animation: 'slide_from_right' }}
       />
+      {/* 完整许可证与第三方声明页（关于页入口；APK 随包许可文本合规展示） */}
+      <Stack.Screen
+        name="license"
+        options={{ animation: 'slide_from_right' }}
+      />
       <Stack.Screen name="import" options={{ presentation: 'fullScreenModal' }} />
     </Stack>
   );

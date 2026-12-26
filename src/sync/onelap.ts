@@ -4,7 +4,8 @@
  * 接口与流程逆向自社区验证的 OnelapSyncStrava（Go，MIT，Copyright (c) 2026
  * kermit-r-wood）internal/onelap，移植口径逐字对齐其实现（2026-03 官方第三方
  * 通道关停后的可行方案）——本文件属其 MIT 声明覆盖的实质性移植，版权声明保留于
- * README「许可证」节。三个动作：
+ * README「许可证」节与 THIRD_PARTY_NOTICES.md（上游 MIT 授权不受本项目 MITNC-1.1
+ * 的 Excluded Party 排除条款影响）。三个动作：
  *   login(account, password) → listSince(session, since) → getFileRef → download
  *
  * 依赖注入（RN 与 node:test 共用本模块，不 import 任何 RN/Expo）：
